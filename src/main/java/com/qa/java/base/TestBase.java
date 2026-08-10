@@ -59,11 +59,13 @@ public class TestBase {
 
 		driver.get(prop.getProperty("url"));
 
+
 		driver.manage().window().maximize();
 		driver.manage().deleteAllCookies();
 		driver.manage().timeouts().pageLoadTimeout(Duration.ofSeconds(30));
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
 
 	}
+
 
 }

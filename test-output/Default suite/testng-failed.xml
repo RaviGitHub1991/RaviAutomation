@@ -3,6 +3,7 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
+<<<<<<< HEAD
       <class name="com.qa.java.test.LoginPageTest">
         <methods>
           <include name="loginPageTitle"/>
@@ -10,6 +11,16 @@
           <include name="setUp"/>
         </methods>
       </class> <!-- com.qa.java.test.LoginPageTest -->
+=======
+      <class name="com.qa.java.test.ContactUsPageTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="verifyContactLable"/>
+          <include name="tearDown"/>
+          <include name="verifyDataFill" invocation-numbers="0 1 2 3 4"/>
+        </methods>
+      </class> <!-- com.qa.java.test.ContactUsPageTest -->
+>>>>>>> 9c05dff2291e70c203f7d2760b8925bcfd74fd80
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

@@ -58,5 +58,4 @@ public class HomePage extends TestBase {
 		contactUsLink.click();
 		return new ContactUsPage(driver);
 	}
-
 }

@@ -11,7 +11,6 @@ import com.qa.java.listener.TestListener;
 import com.qa.java.pages.ContactUsPage;
 import com.qa.java.pages.HomePage;
 import com.qa.java.pages.LoginPage;
-
 @Listeners(TestListener.class)
 public class HomePageTest extends TestBase {
 	LoginPage loginPage;

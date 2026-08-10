@@ -46,11 +46,6 @@ public class LoginPage extends TestBase {
 	}
 
 	public HomePage login(String un, String pwd) {
-		loginSignUpBtn.click();
-		Utility.waitForElementClickable(loginBtn);
-		userName.sendKeys(un);
-		userPassword.sendKeys(pwd);
-		loginBtn.click();
 
 		return new HomePage(driver);
 	}

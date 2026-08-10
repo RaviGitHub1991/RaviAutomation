@@ -1,7 +1,6 @@
 package com.qa.java.test;
 
 import java.io.IOException;
-
 import org.testng.Assert;
 import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeMethod;
@@ -15,6 +14,7 @@ import com.qa.java.pages.ContactUsPage;
 import com.qa.java.pages.HomePage;
 import com.qa.java.pages.LoginPage;
 import com.qa.java.utility.Utility;
+
 @Listeners(TestListener.class)
 public class ContactUsPageTest extends TestBase {
 

@@ -16,7 +16,6 @@ import org.openqa.selenium.WebElement;
 
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
-
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.google.common.io.Files;
@@ -34,11 +33,11 @@ public class Utility extends TestBase {
 		TakesScreenshot ts = (TakesScreenshot) driver;
 		File src = ts.getScreenshotAs(OutputType.FILE);
 		File dest = new File("./screenshots/" + testName + ".png");
+
 		try {
 			Files.copy(src, dest);
 			System.out.println("Screenshot captured successfully");
 		} catch (IOException e) {
-
 			e.printStackTrace();
 		}
 	}

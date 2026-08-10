@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<<<<<<< HEAD
 <testng-results retried="2" ignored="2" total="5" passed="0" failed="1" skipped="0">
   <reporter-output>
   </reporter-output>
@@ -166,6 +167,49 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
           </reporter-output>
         </test-method> <!-- loginPageTitle -->
         <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.java.test.LoginPageTest@7c9d8e2]" started-at="2026-08-10T13:11:50 IST" name="tearDown" finished-at="2026-08-10T13:11:50 IST" duration-ms="339" status="PASS">
+=======
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-07-07T19:26:47 IST" name="Default suite" finished-at="2026-07-07T19:28:10 IST" duration-ms="82965">
+    <groups>
+    </groups>
+    <test started-at="2026-07-07T19:26:47 IST" name="Default test" finished-at="2026-07-07T19:28:10 IST" duration-ms="82965">
+      <class name="com.qa.java.test.LoginPageTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.qa.java.test.LoginPageTest@139982de]" started-at="2026-07-07T19:26:47 IST" name="setUp" finished-at="2026-07-07T19:27:09 IST" duration-ms="21427" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="loginPageLogoTest()[pri:1, instance:com.qa.java.test.LoginPageTest@139982de]" started-at="2026-07-07T19:27:09 IST" name="loginPageLogoTest" finished-at="2026-07-07T19:27:10 IST" duration-ms="1477" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginPageLogoTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.java.test.LoginPageTest@139982de]" started-at="2026-07-07T19:27:10 IST" name="tearDown" finished-at="2026-07-07T19:27:16 IST" duration-ms="5322" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.qa.java.test.LoginPageTest@139982de]" started-at="2026-07-07T19:27:16 IST" name="setUp" finished-at="2026-07-07T19:27:35 IST" duration-ms="19128" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="loginPageTitle()[pri:2, instance:com.qa.java.test.LoginPageTest@139982de]" started-at="2026-07-07T19:27:35 IST" name="loginPageTitle" finished-at="2026-07-07T19:27:35 IST" duration-ms="103" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginPageTitle -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.java.test.LoginPageTest@139982de]" started-at="2026-07-07T19:27:35 IST" name="tearDown" finished-at="2026-07-07T19:27:36 IST" duration-ms="749" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.qa.java.test.LoginPageTest@139982de]" started-at="2026-07-07T19:27:36 IST" name="setUp" finished-at="2026-07-07T19:27:51 IST" duration-ms="15487" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="loginTest()[pri:3, instance:com.qa.java.test.LoginPageTest@139982de]" started-at="2026-07-07T19:27:51 IST" name="loginTest" finished-at="2026-07-07T19:28:08 IST" duration-ms="16316" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.java.test.LoginPageTest@139982de]" started-at="2026-07-07T19:28:08 IST" name="tearDown" finished-at="2026-07-07T19:28:10 IST" duration-ms="2545" status="PASS">
+>>>>>>> 9c05dff2291e70c203f7d2760b8925bcfd74fd80
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->

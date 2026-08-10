@@ -40,6 +40,7 @@ public class ContactUsPage extends TestBase {
 	}
 
 	public void fillTheContactForm(String name, String email, String subject, String msg, String file) {
+
 		contactNameField.sendKeys(name);
 		contactEmailField.sendKeys(email);
 		contactSubField.sendKeys(subject);
@@ -47,5 +48,6 @@ public class ContactUsPage extends TestBase {
 		contactUploadFile.sendKeys(file);
 		contactSubmitBtn.click();
 	}
+
 
 }
