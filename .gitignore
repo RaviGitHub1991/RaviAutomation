@@ -1,5 +1,8 @@
 /target/
 /test-output/
+<<<<<<< HEAD
 /.settings/org.eclipse.jdt.core.prefs
 /Reports/
 /screenshots/
+=======
+>>>>>>> 1ee2f357f6ab9f5189c9446f5213fd8cdabe4361
