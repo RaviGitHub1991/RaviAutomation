@@ -29,10 +29,10 @@ public class LoginPageTest extends TestBase {
 		// homePage=new HomePage(driver);
 	}
 
-	@Test(priority = 2)
+	@Test(priority = 2,retryAnalyzer = RetryAnalyzer.class)
 	public void loginPageTitle() {
 		String validateLoginPageTitlt = loginPage.validateLoginPageTitlt();
-		Assert.assertEquals(validateLoginPageTitlt, "Automation Exercise");
+		Assert.assertEquals(validateLoginPageTitlt, "Automation Exerciseeee");
 	}
 
 	@Test(priority = 1)

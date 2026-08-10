@@ -19,12 +19,16 @@ public class TestListener implements ITestListener {
 
 		Utility.takeScreenShot(result.getName());
 		System.out.println(result.getName() + "Test Failed");
+		//result.getTestName().
+		//test.fail(result.getTestName());
+		test.fail(result.getThrowable());
 
 	}
 
 	@Override
 	public void onTestSuccess(ITestResult result) {
 		System.out.println(result.getName() + " Test Passed");
+		test.pass(result.getTestName());
 	}
 
 	@Override

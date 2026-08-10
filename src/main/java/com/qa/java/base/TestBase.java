@@ -39,10 +39,10 @@ public class TestBase {
 		ChromeOptions options = new ChromeOptions();
 		FirefoxOptions fireFoxOptions = new FirefoxOptions();
 		EdgeOptions edgeOptions = new EdgeOptions();
-		options.addArguments("--headless=new");
-		options.addArguments("--disable-notifications");
-		fireFoxOptions.addArguments("--headless");
-		edgeOptions.addArguments("--headless=new");
+//		options.addArguments("--headless=new");
+//		options.addArguments("--disable-notifications");
+//		fireFoxOptions.addArguments("--headless");
+//		edgeOptions.addArguments("--headless=new");
 		String browser = prop.getProperty("browserName");
 		if (browser.equalsIgnoreCase("chrome")) {
 

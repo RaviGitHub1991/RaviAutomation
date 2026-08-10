@@ -99,7 +99,6 @@
 			<version>7.20.1</version>
 		</dependency>
 
-
 	</dependencies>
 
 
@@ -126,7 +125,14 @@
 				<plugin>
 					<artifactId>maven-surefire-plugin</artifactId>
 					<version>3.3.0</version>
+					
 					<configuration>
+					<!--
+					<parameter>
+					      <suiteName>   </suiteName>
+					      
+					</parameter>
+					-->
 						<suiteXmlFiles>
 							<suiteXmlFile>testng.xml</suiteXmlFile>
 						</suiteXmlFiles>
@@ -155,6 +161,7 @@
 					<version>3.6.1</version>
 				</plugin>
 			</plugins>
+			
 		</pluginManagement>
 	</build>
 </project>
